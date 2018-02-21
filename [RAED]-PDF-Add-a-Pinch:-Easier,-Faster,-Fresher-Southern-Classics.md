@@ -1,0 +1,7 @@
+<a href="http://themostbooks.club/?book=0553496417"><img height="200" src="https://images-na.ssl-images-amazon.com/images/I/612f%2Bhnb-TL.jpg" style="display:inline;margin:5px 10px 0px 0px;float:left" width="156"></a><blockquote style="margin:0 0 0 40px;border:none;padding:0px"><b><font size="4">&nbsp;Book details&nbsp;</font></b>
+<p>Author : Robyn Stone</p><p>Pages : 240 pages</p><p>Publisher : Clarkson Potter 2017-03-28</p><p>Language : English</p>&nbsp;
+<a href="http://themostbooks.club/?book=0553496417"><img height="46" src="http://newbook.space/mediahup.gif" width="200"></a>
+
+
+<blockquote style="margin:0 0 0 40px;border:none;padding:0px"><b><font size="5">Book Synopsis&nbsp;</font></b></blockquote><blockquote style="margin:0 0 0 40px;border:none;padding:0px">With a foreword by Ree Drummond, this beautiful book has 100 easier, faster, lightened-up Southern recipes, from the blogger behind the popular Add a Pinch website. A generation ago, home cooks may have had all day to prepare dinner, but most folks now want convenient, fast recipes that don’t rely on canned soups or other processed products. Here, fresh ingredients take center stage in slow cooker meals, casseroles and one-dish suppers, salads, soups, and desserts that have deep, satisfying flavors but are a cinch to make. Smart swaps like Greek yogurt for mayo in pimento cheese and cauliflower “rice?? put a modern spin on these dishes. With 75 color photographs and lots of sidebars, this is the new Southern cooking handbook.</blockquote>
+</blockquote>
