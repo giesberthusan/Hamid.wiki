@@ -1,0 +1,7 @@
+<a href="http://themostbooks.club/?book=1635611792"><img height="200" src="https://images-na.ssl-images-amazon.com/images/I/51i5bpZbUDL.jpg" style="display:inline;margin:5px 10px 0px 0px;float:left" width="156"></a><blockquote style="margin:0 0 0 40px;border:none;padding:0px"><b><font size="4">&nbsp;Book details&nbsp;</font></b>
+<p>Author : </p><p>Pages : 160 pages</p><p>Publisher : Ten Speed Press 2009-09-22</p><p>Language : English</p>&nbsp;
+<a href="http://themostbooks.club/?book=1635611792"><img height="46" src="http://newbook.space/mediahup.gif" width="200"></a>
+
+
+<blockquote style="margin:0 0 0 40px;border:none;padding:0px"><b><font size="5">Book Synopsis&nbsp;</font></b></blockquote><blockquote style="margin:0 0 0 40px;border:none;padding:0px">Wholesome, delicious Japanese comfort food, hot pot cooking satisfies the universal desire for steaming, gratifying and hearty meals the whole family can enjoy. In Japanese Hot Pots, chef Tadashi Ono and food journalist Harris Salat demystify this communal eating tradition for American home cooks with belly-warming dishes from all corners of Japan. Using savory broths and healthy, easy-to-find ingredients such as seafood, poultry, greens, roots, mushrooms, and noodles, these classic one-pot dishes require minimal fuss and preparation, and no special equipment-they re simple, fast recipes to whip up either on the stove or on a tableside portable burner, like they do in Japan.</blockquote>
+</blockquote>
