@@ -1,0 +1,7 @@
+<a href="http://themostbooks.club/?book=0061894559"><img height="200" src="https://images-na.ssl-images-amazon.com/images/I/61DUOSKt3IL.jpg" style="display:inline;margin:5px 10px 0px 0px;float:left" width="156"></a><blockquote style="margin:0 0 0 40px;border:none;padding:0px"><b><font size="4">&nbsp;Book details&nbsp;</font></b>
+<p>Author : Guy Fieri</p><p>Pages : 416 pages</p><p>Publisher : William Morrow Cookbooks 2011-05-03</p><p>Language : English</p>&nbsp;
+<a href="http://themostbooks.club/?book=0061894559"><img height="46" src="http://newbook.space/mediahup.gif" width="200"></a>
+
+
+<blockquote style="margin:0 0 0 40px;border:none;padding:0px"><b><font size="5">Book Synopsis&nbsp;</font></b></blockquote><blockquote style="margin:0 0 0 40px;border:none;padding:0px">Bursting with personality, fun, and flavor, Guy Fieri Food is the first-ever cookbook from the Food Network superstar, host of NBC’s popular game show “Minute to Win It,??  and #1 New York Times bestselling author of Diners, Drive-ins & Dives and More Diners, Drive-ins & Dives. Filled with more than 150 original recipes, gorgeous full-color photos, and loads of great cooking tips, Guy Fieri Food  is an absolute must for any Fieri fan!</blockquote>
+</blockquote>
