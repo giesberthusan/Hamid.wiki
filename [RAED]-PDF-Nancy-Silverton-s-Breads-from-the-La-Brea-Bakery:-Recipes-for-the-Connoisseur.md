@@ -1,0 +1,7 @@
+<a href="http://themostbooks.club/?book=0679409076"><img height="200" src="https://images-na.ssl-images-amazon.com/images/I/51E7hyM6q4L.jpg" style="display:inline;margin:5px 10px 0px 0px;float:left" width="156"></a><blockquote style="margin:0 0 0 40px;border:none;padding:0px"><b><font size="4">&nbsp;Book details&nbsp;</font></b>
+<p>Author : Nancy Silverton</p><p>Pages : 288 pages</p><p>Publisher : Villard 1996-03-05</p><p>Language : English</p>&nbsp;
+<a href="http://themostbooks.club/?book=0679409076"><img height="46" src="http://newbook.space/mediahup.gif" width="200"></a>
+
+
+<blockquote style="margin:0 0 0 40px;border:none;padding:0px"><b><font size="5">Book Synopsis&nbsp;</font></b></blockquote><blockquote style="margin:0 0 0 40px;border:none;padding:0px">A beautiful cookbook from the master baker of the brioche and creme fraiche custard that made Julia Child cry because, "It s a dessert to cry [over]; it s so good."The owner and chef of L.A. s famous and successful La Brea Bakery reveals her magical recipes, adapted for home bakers. Before the baking even begins, Silverton takes the reader through the wonder of bread alchemy, then introduces readers to a wide range of recipes which range from the whimsical to the sublime. From the two-week process of creating the starter to the ingredients and equipment needed, to the required temperature control needed for the perfect loaf, beginner and advanced bread makers and bakers will enjoy this incredible, classic cookbook.</blockquote>
+</blockquote>
